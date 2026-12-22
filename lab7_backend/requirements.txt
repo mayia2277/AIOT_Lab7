@@ -1,0 +1,12 @@
+Flask==2.3.3
+Flask-Cors==4.0.0
+python-dotenv==1.0.0
+requests==2.31.0
+openai-whisper==20231117
+torch==2.15.0
+pyttsx3==2.99
+pywin32==312
+flask-sock==1.0.0
+simple-websocket==1.2.1
+websockets==17.4
+numpy==2.4.6
